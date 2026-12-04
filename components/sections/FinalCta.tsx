@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useRef } from "react";
-import { Container, Button } from "@/components/ui/primitives";
+import { Container, Button, Eyebrow } from "@/components/ui/primitives";
 import { useGsapScope } from "@/lib/gsap";
 
 type Props = { title?: string; text?: string; secondary?: { label: string; href: string } };
@@ -36,7 +36,9 @@ export function FinalCta({
       ))}
 
       <Container className="text-center">
-        <p data-cta-in className="mb-5 font-mono text-[11px] uppercase tracking-[0.18em] text-emerald-400">Let’s build your growth system</p>
+        <div data-cta-in className="flex justify-center">
+          <Eyebrow tone="dark">Let’s build your growth system</Eyebrow>
+        </div>
         <h2 id="cta-title" data-cta-in className="mx-auto max-w-3xl text-balance text-3xl font-extrabold leading-[1.1] sm:text-4xl lg:text-5xl">
           {title}
         </h2>

@@ -8,13 +8,17 @@ export function Container({ children, className = "" }: { children: ReactNode; c
 
 export function Eyebrow({ children, tone = "light" }: { children: ReactNode; tone?: "light" | "dark" }) {
   return (
-    <p
-      className={`mb-4 flex items-center gap-3 font-mono text-[11px] font-medium uppercase tracking-[0.18em] ${
-        tone === "dark" ? "text-emerald-400" : "text-emerald-700"
-      }`}
-    >
-      <span className="h-px w-8 bg-current" aria-hidden />
-      {children}
+    <p className="mb-5 flex">
+      <span
+        className={`inline-flex items-center gap-2.5 rounded-full border py-1.5 pl-3 pr-4 font-display text-[11px] font-bold uppercase leading-5 tracking-[0.12em] ${
+          tone === "dark"
+            ? "border-emerald-400/30 bg-emerald-400/10 text-emerald-300"
+            : "border-emerald-600/25 bg-emerald-50 text-emerald-800"
+        }`}
+      >
+        <span className="size-2 shrink-0 rounded-full bg-emerald-500 shadow-[0_0_0_4px_rgba(16,185,129,0.2)]" aria-hidden />
+        {children}
+      </span>
     </p>
   );
 }
