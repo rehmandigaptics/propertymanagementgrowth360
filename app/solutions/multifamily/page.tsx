@@ -6,12 +6,12 @@ import { FinalCta } from "@/components/sections/FinalCta";
 import { pageMeta } from "@/lib/seo";
 import { industry, service } from "@/lib/site";
 
-export const metadata = pageMeta("Multifamily Property Management CRM", "Win apartment portfolios with structured pipelines, centralized communication and owner reporting workflows.", "/solutions/multifamily", "/images/multifamily-apartment-courtyard.webp");
+export const metadata = pageMeta("Multifamily Property Management CRM", "Win apartment portfolios with structured pipelines, centralized communication and owner reporting workflows.", "/solutions/multifamily", "/propertymanagementgrowth360/images/multifamily-apartment-courtyard.webp");
 
 export default function Page() {
   return (
     <>
-      <PageHero image={{ src: "/images/multifamily-leasing-plan-review.webp", alt: "Leasing manager reviewing apartment community plans with a developer" }} crumbs={[{ label: "Solutions", href: "/solutions" }, { label: "Multifamily" }]} eyebrow="Multifamily property management" title="Win communities, then scale the way you serve them." lead="Larger portfolios bring bigger opportunities and more moving parts. Structure your acquisition and handover before volume arrives." secondary={{ label: "n8n automation", href: "/services/n8n-automation" }} />
+      <PageHero image={{ src: "/propertymanagementgrowth360/images/multifamily-leasing-plan-review.webp", alt: "Leasing manager reviewing apartment community plans with a developer" }} crumbs={[{ label: "Solutions", href: "/solutions" }, { label: "Multifamily" }]} eyebrow="Multifamily property management" title="Win communities, then scale the way you serve them." lead="Larger portfolios bring bigger opportunities and more moving parts. Structure your acquisition and handover before volume arrives." secondary={{ label: "n8n automation", href: "/services/n8n-automation" }} />
       <Section eyebrow="Operating reality" title="Where multifamily growth strains a team">
         <PointGrid items={[
           { t: "Takeover pressure", d: "Transitions have hard dates, many documents and several parties." },
@@ -32,8 +32,8 @@ export default function Page() {
         ]} />
       </Section>
       <FeatureRows rows={[
-        { t: "Business development with memory", d: "Developers and owners return with new projects. Keep the relationship warm between deals.", bullets: ["Developer and owner nurture tracks", "Pipeline view by market", "Notes and history on every contact"], image: { src: "/images/multifamily-apartment-courtyard.webp", alt: "Multifamily apartment community around a landscaped courtyard" }, link: { href: "/crm-platform", label: "See the CRM" } },
-        { t: "Owner visibility without extra work", d: "Automate the collection and delivery of routine updates where your systems allow.", bullets: ["Scheduled summaries", "Exception alerts", "Consistent format across properties"], image: { src: "/images/crm-dashboard-device-mockup.webp", alt: "CRM dashboard shown across a laptop, tablet and phone" } },
+        { t: "Business development with memory", d: "Developers and owners return with new projects. Keep the relationship warm between deals.", bullets: ["Developer and owner nurture tracks", "Pipeline view by market", "Notes and history on every contact"], image: { src: "/propertymanagementgrowth360/images/multifamily-apartment-courtyard.webp", alt: "Multifamily apartment community around a landscaped courtyard" }, link: { href: "/crm-platform", label: "See the CRM" } },
+        { t: "Owner visibility without extra work", d: "Automate the collection and delivery of routine updates where your systems allow.", bullets: ["Scheduled summaries", "Exception alerts", "Consistent format across properties"], image: { src: "/propertymanagementgrowth360/images/crm-dashboard-device-mockup.webp", alt: "CRM dashboard shown across a laptop, tablet and phone" } },
       ]} />
       <FaqBlock items={[
         { q: "Does this replace leasing software?", a: "No. It complements your property management and leasing systems with owner-focused sales and communication." },

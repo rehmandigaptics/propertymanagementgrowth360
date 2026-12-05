@@ -5,7 +5,7 @@ import { FinalCta } from "@/components/sections/FinalCta";
 import { pageMeta } from "@/lib/seo";
 import { service } from "@/lib/site";
 
-export const metadata = pageMeta("Email & SMS Marketing", "Nurture property owner leads with personalized, permission-based email and SMS campaigns and automated follow-ups.", "/services/email-sms-marketing", "/images/property-owner-reading-message.webp");
+export const metadata = pageMeta("Email & SMS Marketing", "Nurture property owner leads with personalized, permission-based email and SMS campaigns and automated follow-ups.", "/services/email-sms-marketing", "/propertymanagementgrowth360/images/property-owner-reading-message.webp");
 
 export default function Page() {
   return (

@@ -30,7 +30,7 @@ export function Solutions() {
                 <Link href={INDUSTRIES[i].href} className="group relative block h-[320px] overflow-hidden rounded-lg bg-navy-900 sm:h-[360px] lg:h-[400px]">
                   <div data-reveal="mask" className="absolute inset-0">
                     <Image
-                      src={`/images/${c.img}.webp`}
+                      src={`/propertymanagementgrowth360/images/${c.img}.webp`}
                       alt={c.alt}
                       fill
                       sizes="(min-width: 1024px) 40vw, (min-width: 640px) 50vw, 100vw"

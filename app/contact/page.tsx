@@ -8,7 +8,7 @@ import { pageMeta } from "@/lib/seo";
 
 const FORM_ID = "gAdLlbgnVGvkAmsFoEu6";
 
-export const metadata = pageMeta("Contact Us", "Contact PropertyManagementGrowth360 about CRM, lead generation and automation for your property management company.", "/contact", "/images/client-support-advisor-headset.webp");
+export const metadata = pageMeta("Contact Us", "Contact PropertyManagementGrowth360 about CRM, lead generation and automation for your property management company.", "/contact", "/propertymanagementgrowth360/images/client-support-advisor-headset.webp");
 
 const PATHS = [
   { href: "/faqs", t: "Read the FAQs", d: "Quick answers on setup and integrations.", Icon: CircleHelp },
@@ -18,7 +18,7 @@ const PATHS = [
 export default function Page() {
   return (
     <>
-      <PageHero crumbs={[{ label: "Contact Us" }]} eyebrow="Contact" title="Tell us about your portfolio." lead="Whether you’re comparing CRMs or fixing a leaky follow-up process, start the conversation here." actions={false} image={{ src: "/images/client-support-advisor-headset.webp", alt: "Client support advisor wearing a headset at a desk" }} />
+      <PageHero crumbs={[{ label: "Contact Us" }]} eyebrow="Contact" title="Tell us about your portfolio." lead="Whether you’re comparing CRMs or fixing a leaky follow-up process, start the conversation here." actions={false} image={{ src: "/propertymanagementgrowth360/images/client-support-advisor-headset.webp", alt: "Client support advisor wearing a headset at a desk" }} />
       <Section>
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-[7fr_5fr] lg:gap-16">
           <div data-reveal="left" className="relative overflow-hidden rounded-3xl border border-slate-200 bg-white p-6 shadow-[0_36px_70px_-44px_rgba(11,22,40,0.4)] sm:p-9">
@@ -62,7 +62,7 @@ export default function Page() {
               ))}
             </ul>
             <div className="relative mt-5 aspect-[4/3] overflow-hidden rounded-3xl shadow-[0_30px_56px_-34px_rgba(11,22,40,0.5)]">
-              <Image src="/images/advisor-meeting-property-owners.webp" alt="Property management advisor meeting two property owners at their kitchen table" fill sizes="(min-width:1024px) 40vw, 100vw" className="object-cover" />
+              <Image src="/propertymanagementgrowth360/images/advisor-meeting-property-owners.webp" alt="Property management advisor meeting two property owners at their kitchen table" fill sizes="(min-width:1024px) 40vw, 100vw" className="object-cover" />
             </div>
           </div>
         </div>

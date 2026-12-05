@@ -6,15 +6,15 @@ import { FinalCta } from "@/components/sections/FinalCta";
 import { pageMeta } from "@/lib/seo";
 import { service } from "@/lib/site";
 
-export const metadata = pageMeta("Property Owner Lead Generation", "Lead generation for property management companies: attract rental owners, landlords and investors and track every inquiry to its source.", "/services/lead-generation", "/images/advisor-meeting-property-owners.webp");
+export const metadata = pageMeta("Property Owner Lead Generation", "Lead generation for property management companies: attract rental owners, landlords and investors and track every inquiry to its source.", "/services/lead-generation", "/propertymanagementgrowth360/images/advisor-meeting-property-owners.webp");
 
 export default function Page() {
   return (
     <>
       <PageHero crumbs={[{ label: "Services", href: "/services" }, { label: "Lead Generation" }]} eyebrow="Property owner acquisition" title="Fill your pipeline with owners, not tenants." lead="Targeted campaigns that reach landlords, rental owners and investors — with every inquiry captured, tagged and followed up inside your CRM." visual={<ChannelFunnel />} secondary={{ label: "See the CRM behind it", href: "/crm-platform" }} />
       <FeatureRows rows={[
-        { t: "Know exactly who you want to manage", d: "Good lead generation starts with a clear owner profile. We define property types, areas and portfolio sizes before spending anything.", bullets: ["Ideal-owner profile and service-area map", "Offers such as a rental analysis or management review", "Exclusions that keep tenant inquiries out of owner campaigns"], image: { src: "/images/advisor-meeting-property-owners.webp", alt: "Property management advisor meeting two property owners at their kitchen table" } },
-        { t: "Capture and respond while interest is high", d: "Forms, calls and ad lead forms land in one pipeline, and the first reply goes out automatically.", bullets: ["Source and campaign recorded on every contact", "Instant text and email with a booking link", "Assignment and reminders so nobody sits unanswered"], image: { src: "/images/owner-phone-reviewing-paperwork.webp", alt: "Property owner on a phone call while reviewing rental paperwork" }, link: { href: "/services/email-sms-marketing", label: "Email & SMS nurture" } },
+        { t: "Know exactly who you want to manage", d: "Good lead generation starts with a clear owner profile. We define property types, areas and portfolio sizes before spending anything.", bullets: ["Ideal-owner profile and service-area map", "Offers such as a rental analysis or management review", "Exclusions that keep tenant inquiries out of owner campaigns"], image: { src: "/propertymanagementgrowth360/images/advisor-meeting-property-owners.webp", alt: "Property management advisor meeting two property owners at their kitchen table" } },
+        { t: "Capture and respond while interest is high", d: "Forms, calls and ad lead forms land in one pipeline, and the first reply goes out automatically.", bullets: ["Source and campaign recorded on every contact", "Instant text and email with a booking link", "Assignment and reminders so nobody sits unanswered"], image: { src: "/propertymanagementgrowth360/images/owner-phone-reviewing-paperwork.webp", alt: "Property owner on a phone call while reviewing rental paperwork" }, link: { href: "/services/email-sms-marketing", label: "Email & SMS nurture" } },
       ]} />
       <Section tone="white" eyebrow="Channels" title="A mix chosen for your market">
         <PointGrid items={[

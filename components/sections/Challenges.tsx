@@ -21,7 +21,7 @@ export function Challenges() {
           <div className="lg:sticky lg:top-28 lg:self-start">
             <div data-reveal="mask" className="relative aspect-[4/3.4] overflow-hidden rounded-lg sm:aspect-[4/3] lg:aspect-[4/4.6]">
               <Image
-                src="/images/property-manager-busy-desk.webp"
+                src="/propertymanagementgrowth360/images/property-manager-busy-desk.webp"
                 alt="Busy property manager taking a phone call while writing notes at a desk with a laptop"
                 fill
                 sizes="(min-width: 1024px) 40vw, 100vw"

@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     title: "PropertyManagementGrowth360 — Manage More Properties. Close More Deals.",
     description: siteDescription,
     type: "website",
-    images: [{ url: "/images/luxury-apartment-building-dusk.webp", width: 1400, height: 933 }],
+    images: [{ url: "/propertymanagementgrowth360/images/luxury-apartment-building-dusk.webp", width: 1400, height: 933 }],
   },
   twitter: { card: "summary_large_image" },
 };

@@ -6,7 +6,7 @@ import { FinalCta } from "@/components/sections/FinalCta";
 import { pageMeta } from "@/lib/seo";
 import { service } from "@/lib/site";
 
-export const metadata = pageMeta("GoHighLevel (GHL) Services", "GoHighLevel setup, customization, pipelines, funnels, workflows and integrations configured for property management companies.", "/services/gohighlevel", "/images/sales-pipeline-monitor.webp");
+export const metadata = pageMeta("GoHighLevel (GHL) Services", "GoHighLevel setup, customization, pipelines, funnels, workflows and integrations configured for property management companies.", "/services/gohighlevel", "/propertymanagementgrowth360/images/sales-pipeline-monitor.webp");
 
 export default function Page() {
   return (
@@ -30,7 +30,7 @@ export default function Page() {
           { t: "Train & refine", d: "Walk your team through daily use and adjust after real activity." },
         ]} />
       </Section>
-      <ImageBand src="/images/team-planning-workshop.webp" alt="Team mapping a process with sticky notes during a workshop" title="Adoption matters more than features." text="We keep the setup lean enough that leasing and business development staff actually use it every day, then add complexity only when it earns its place." />
+      <ImageBand src="/propertymanagementgrowth360/images/team-planning-workshop.webp" alt="Team mapping a process with sticky notes during a workshop" title="Adoption matters more than features." text="We keep the setup lean enough that leasing and business development staff actually use it every day, then add complexity only when it earns its place." />
       <FaqBlock tone="paper" items={[
         { q: "Do we need our own GoHighLevel subscription?", a: "That depends on how your engagement is structured. We explain the options and any third-party platform costs before you commit." },
         { q: "Can you fix an existing account?", a: "Yes. We can audit and clean up pipelines, fields and workflows in an account you already use." },

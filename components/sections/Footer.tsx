@@ -72,7 +72,7 @@ export function Footer() {
             <p className="flex items-center gap-3 text-xs">
               Powered by
               <a href="https://360growthlab.com" target="_blank" rel="noopener" className="rounded transition-opacity hover:opacity-80">
-                <Image src="/images/360growthlab-logo.avif" alt="360 Growth Lab website" width={104} height={28} unoptimized />
+                <Image src="/propertymanagementgrowth360/images/360growthlab-logo.avif" alt="360 Growth Lab website" width={104} height={28} unoptimized />
               </a>
             </p>
           </div>

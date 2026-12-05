@@ -6,7 +6,7 @@ import { ScopeBuilder } from "@/components/widgets/main";
 import { FinalCta } from "@/components/sections/FinalCta";
 import { pageMeta } from "@/lib/seo";
 
-export const metadata = pageMeta("Pricing & Plans", "Custom-quoted CRM, automation and growth plans for property management companies. Outline your scope and request a quote.", "/pricing", "/images/owner-signing-management-agreement.webp");
+export const metadata = pageMeta("Pricing & Plans", "Custom-quoted CRM, automation and growth plans for property management companies. Outline your scope and request a quote.", "/pricing", "/propertymanagementgrowth360/images/owner-signing-management-agreement.webp");
 
 const PLANS = [
   { n: "CRM Foundation", for: "Getting organized", Icon: Users, items: ["Owner pipeline and contacts", "Shared inbox and calendar", "Core follow-up automations", "Onboarding and training"] },
@@ -17,7 +17,7 @@ const PLANS = [
 export default function Page() {
   return (
     <>
-      <PageHero variant="split" crumbs={[{ label: "Pricing" }]} eyebrow="Pricing" title="Priced around your scope, not a sticker." lead="Property management companies differ widely. We quote after understanding your portfolio, tools and goals." image={{ src: "/images/owner-signing-management-agreement.webp", alt: "Property owner signing a management agreement across the table from a manager" }} secondary={{ label: "Common questions", href: "/faqs" }} />
+      <PageHero variant="split" crumbs={[{ label: "Pricing" }]} eyebrow="Pricing" title="Priced around your scope, not a sticker." lead="Property management companies differ widely. We quote after understanding your portfolio, tools and goals." image={{ src: "/propertymanagementgrowth360/images/owner-signing-management-agreement.webp", alt: "Property owner signing a management agreement across the table from a manager" }} secondary={{ label: "Common questions", href: "/faqs" }} />
       <Section eyebrow="Plans" title="Three starting points" intro="Final scope and pricing are confirmed in a written proposal.">
         <ul data-stagger-group className="grid grid-cols-1 gap-5 lg:grid-cols-3 lg:py-4">
           {PLANS.map(({ n, for: audience, items, featured, Icon }) => (

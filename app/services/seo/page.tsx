@@ -5,13 +5,13 @@ import { FinalCta } from "@/components/sections/FinalCta";
 import { pageMeta } from "@/lib/seo";
 import { service } from "@/lib/site";
 
-export const metadata = pageMeta("SEO for Property Management Companies", "Local SEO, technical SEO and content that help property management companies get found by rental owners and boards.", "/services/seo", "/images/local-search-map-laptop.webp");
+export const metadata = pageMeta("SEO for Property Management Companies", "Local SEO, technical SEO and content that help property management companies get found by rental owners and boards.", "/services/seo", "/propertymanagementgrowth360/images/local-search-map-laptop.webp");
 
 export default function Page() {
   return (
     <>
       <PageHero variant="flip" crumbs={[{ label: "Services", href: "/services" }, { label: "SEO" }]} eyebrow="Search engine optimization" title="Be the manager owners find nearby." lead="Local and organic SEO built around the areas and property types you serve, so owners discover you while comparing options." visual={<SearchPreview />} secondary={{ label: "Paid marketing", href: "/services/digital-marketing" }} />
-      <SplitList eyebrow="Foundations" title="Four layers of local visibility" intro="SEO compounds when the basics are right. We work through them in order." image={{ src: "/images/local-search-map-laptop.webp", alt: "Marketer reviewing local map search results on a laptop" }} items={[
+      <SplitList eyebrow="Foundations" title="Four layers of local visibility" intro="SEO compounds when the basics are right. We work through them in order." image={{ src: "/propertymanagementgrowth360/images/local-search-map-laptop.webp", alt: "Marketer reviewing local map search results on a laptop" }} items={[
         { t: "Business profile", d: "Accurate categories, service areas, hours, photos and consistent contact information." },
         { t: "Technical health", d: "Crawlable pages, fast loading, mobile usability and structured data." },
         { t: "Local content", d: "Useful pages about the neighbourhoods, property types and questions owners actually have." },
@@ -25,7 +25,7 @@ export default function Page() {
           { t: "Specialist intent", d: "HOA, vacation rental, multifamily and commercial management searches." },
         ]} />
       </Section>
-      <FeatureRows rows={[{ t: "Reporting you can read", d: "We show visibility, traffic and inquiries together, so SEO is judged by business outcomes.", bullets: ["Search queries and landing pages", "Calls and form submissions from organic search", "Work completed and what comes next"], image: { src: "/images/colleagues-reviewing-performance-report.webp", alt: "Two colleagues reviewing performance charts at a standing table" }, link: { href: "/services/reporting-analytics", label: "Reporting & analytics" } }]} />
+      <FeatureRows rows={[{ t: "Reporting you can read", d: "We show visibility, traffic and inquiries together, so SEO is judged by business outcomes.", bullets: ["Search queries and landing pages", "Calls and form submissions from organic search", "Work completed and what comes next"], image: { src: "/propertymanagementgrowth360/images/colleagues-reviewing-performance-report.webp", alt: "Two colleagues reviewing performance charts at a standing table" }, link: { href: "/services/reporting-analytics", label: "Reporting & analytics" } }]} />
       <FaqBlock items={[
         { q: "Can you guarantee a first-page ranking?", a: "No. Search engines control rankings and nobody can guarantee a position." },
         { q: "How long does SEO take?", a: "It is typically a months-long effort whose pace depends on competition, your site and your market." },

@@ -5,7 +5,7 @@ import { FinalCta } from "@/components/sections/FinalCta";
 import { pageMeta } from "@/lib/seo";
 import { industry, service } from "@/lib/site";
 
-export const metadata = pageMeta("HOA & Community Management CRM", "Manage board relationships, bids and renewals with clear follow-up cadences for HOA and community management companies.", "/solutions/hoa-community", "/images/hoa-board-meeting.webp");
+export const metadata = pageMeta("HOA & Community Management CRM", "Manage board relationships, bids and renewals with clear follow-up cadences for HOA and community management companies.", "/solutions/hoa-community", "/propertymanagementgrowth360/images/hoa-board-meeting.webp");
 
 export default function Page() {
   return (
@@ -17,7 +17,7 @@ export default function Page() {
         { t: "Slow decisions", d: "Patient, useful follow-up wins over occasional check-ins." },
         { t: "Renewal surprises", d: "Early visibility gives time to address concerns before a vote." },
       ]} />
-      <ImageBand src="/images/hoa-board-meeting.webp" alt="Community manager presenting to a homeowners association board" title="Communities remember responsiveness." text="Record every request and reply so your team can show boards exactly what was done." />
+      <ImageBand src="/propertymanagementgrowth360/images/hoa-board-meeting.webp" alt="Community manager presenting to a homeowners association board" title="Communities remember responsiveness." text="Record every request and reply so your team can show boards exactly what was done." />
       <Section eyebrow="Engagement plan" title="From first bid to renewal">
         <Steps items={[
           { t: "Research", d: "Note association size, amenities, contract timing and decision process." },

@@ -6,13 +6,13 @@ import { FinalCta } from "@/components/sections/FinalCta";
 import { pageMeta } from "@/lib/seo";
 import { industry, service } from "@/lib/site";
 
-export const metadata = pageMeta("Residential Property Management CRM & Marketing", "CRM, lead generation and automation for residential property managers winning single-family and small-portfolio owners.", "/solutions/residential", "/images/single-family-rental-home.webp");
+export const metadata = pageMeta("Residential Property Management CRM & Marketing", "CRM, lead generation and automation for residential property managers winning single-family and small-portfolio owners.", "/solutions/residential", "/propertymanagementgrowth360/images/single-family-rental-home.webp");
 
 export default function Page() {
   return (
     <>
-      <PageHero variant="photo" image={{ src: "/images/single-family-rental-home.webp", alt: "Contemporary single-family rental home with a landscaped front lawn" }} crumbs={[{ label: "Solutions", href: "/solutions" }, { label: "Residential" }]} eyebrow="Residential property management" title="Win the owner with one rental — and the one with ten." lead="Residential owners compare quickly and decide personally. Respond fast, stay helpful and make onboarding feel effortless." secondary={{ label: "Explore the CRM", href: "/crm-platform" }} />
-      <SplitList eyebrow="What gets in the way" title="Small portfolios, high touch" intro="Residential growth is made of many individual conversations, and each one is easy to lose." image={{ src: "/images/property-owner-key-handover.webp", alt: "Property manager handing house keys to an owner on the front porch of a rental home" }} items={[
+      <PageHero variant="photo" image={{ src: "/propertymanagementgrowth360/images/single-family-rental-home.webp", alt: "Contemporary single-family rental home with a landscaped front lawn" }} crumbs={[{ label: "Solutions", href: "/solutions" }, { label: "Residential" }]} eyebrow="Residential property management" title="Win the owner with one rental — and the one with ten." lead="Residential owners compare quickly and decide personally. Respond fast, stay helpful and make onboarding feel effortless." secondary={{ label: "Explore the CRM", href: "/crm-platform" }} />
+      <SplitList eyebrow="What gets in the way" title="Small portfolios, high touch" intro="Residential growth is made of many individual conversations, and each one is easy to lose." image={{ src: "/propertymanagementgrowth360/images/property-owner-key-handover.webp", alt: "Property manager handing house keys to an owner on the front porch of a rental home" }} items={[
         { t: "Tenant calls bury owner calls", d: "Without separate routing, a prospective owner waits behind routine requests." },
         { t: "Accidental landlords need guidance", d: "First-time owners often need education before they are ready to sign." },
         { t: "Fee shopping", d: "A slow or vague proposal invites comparison on price alone." },
@@ -30,7 +30,7 @@ export default function Page() {
           { kind: "Onboard", t: "Welcome pack", d: "Agreement and checklist sent." },
         ]} />
       </Section>
-      <FeatureRows rows={[{ t: "Keep owners after you win them", d: "Retention protects growth. Consistent communication gives owners fewer reasons to leave.", bullets: ["Scheduled owner updates", "Review requests at positive moments", "Referral asks to happy clients"], image: { src: "/images/advisor-meeting-property-owners.webp", alt: "Property management advisor meeting two property owners at their kitchen table" }, link: { href: "/services/reputation-management", label: "Reputation management" } }]} />
+      <FeatureRows rows={[{ t: "Keep owners after you win them", d: "Retention protects growth. Consistent communication gives owners fewer reasons to leave.", bullets: ["Scheduled owner updates", "Review requests at positive moments", "Referral asks to happy clients"], image: { src: "/propertymanagementgrowth360/images/advisor-meeting-property-owners.webp", alt: "Property management advisor meeting two property owners at their kitchen table" }, link: { href: "/services/reputation-management", label: "Reputation management" } }]} />
       <FaqBlock items={[
         { q: "Is this tenant management software?", a: "No. It focuses on growing and retaining owner relationships and sits alongside your property management software." },
         { q: "Can tenant inquiries be routed elsewhere?", a: "Yes. Forms and call routing can separate residents from prospective owners." },

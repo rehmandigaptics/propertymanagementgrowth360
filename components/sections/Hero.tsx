@@ -173,7 +173,7 @@ export function Hero() {
         <div className="relative md:h-[590px] xl:h-[640px]">
           <div data-himg className="relative h-56 overflow-hidden rounded-2xl ring-1 ring-white/10 sm:h-72 md:absolute md:right-0 md:top-0 md:h-[66%] md:w-[74%]">
             <Image
-              src="/images/luxury-apartment-building-dusk.webp"
+              src="/propertymanagementgrowth360/images/luxury-apartment-building-dusk.webp"
               alt="Modern timber-clad residential home glowing at dusk"
               fill
               priority

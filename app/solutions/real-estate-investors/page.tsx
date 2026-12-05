@@ -5,7 +5,7 @@ import { FinalCta } from "@/components/sections/FinalCta";
 import { pageMeta } from "@/lib/seo";
 import { industry, service } from "@/lib/site";
 
-export const metadata = pageMeta("CRM for Serving Real Estate Investors", "Attract and serve investor clients with fast responses, deal-stage tracking and transparent reporting.", "/solutions/real-estate-investors", "/images/real-estate-investor-rooftop.webp");
+export const metadata = pageMeta("CRM for Serving Real Estate Investors", "Attract and serve investor clients with fast responses, deal-stage tracking and transparent reporting.", "/solutions/real-estate-investors", "/propertymanagementgrowth360/images/real-estate-investor-rooftop.webp");
 
 export default function Page() {
   return (
@@ -24,7 +24,7 @@ export default function Page() {
           </div>
         </div>
       </Section>
-      <FeatureRows tone="navy" rows={[{ t: "Speak the investor’s language", d: "Marketing that leads with operations, reporting and risk control resonates with portfolio owners.", bullets: ["Content for acquisition and turnaround scenarios", "Targeted campaigns and referral partnerships", "Segmented nurture by strategy"], image: { src: "/images/real-estate-investor-rooftop.webp", alt: "Real estate investor reviewing a tablet on a rooftop above residential buildings" }, link: { href: "/services/lead-generation", label: "Lead generation" } }]} />
+      <FeatureRows tone="navy" rows={[{ t: "Speak the investor’s language", d: "Marketing that leads with operations, reporting and risk control resonates with portfolio owners.", bullets: ["Content for acquisition and turnaround scenarios", "Targeted campaigns and referral partnerships", "Segmented nurture by strategy"], image: { src: "/propertymanagementgrowth360/images/real-estate-investor-rooftop.webp", alt: "Real estate investor reviewing a tablet on a rooftop above residential buildings" }, link: { href: "/services/lead-generation", label: "Lead generation" } }]} />
       <Section tone="white" eyebrow="Segments" title="Different investors, different follow-up">
         <CompareTable caption="Investor segments and follow-up" cols={["Segment", "Cares most about", "Useful cadence"]} rows={[
           ["Out-of-state owner", "Communication and trust", "Regular updates"],

@@ -5,7 +5,7 @@ import { FinalCta } from "@/components/sections/FinalCta";
 import { pageMeta } from "@/lib/seo";
 import { industry, service } from "@/lib/site";
 
-export const metadata = pageMeta("Commercial Property Management CRM", "Track long sales cycles, multiple decision-makers and proposals for office, retail and industrial property management.", "/solutions/commercial", "/images/commercial-office-building-plaza.webp");
+export const metadata = pageMeta("Commercial Property Management CRM", "Track long sales cycles, multiple decision-makers and proposals for office, retail and industrial property management.", "/solutions/commercial", "/propertymanagementgrowth360/images/commercial-office-building-plaza.webp");
 
 export default function Page() {
   return (
@@ -19,7 +19,7 @@ export default function Page() {
           { t: "Relationship history", d: "Preserve context when team members change." },
         ]} />
       </Section>
-      <ImageBand src="/images/commercial-property-manager-lobby-tour.webp" alt="Commercial property manager showing two clients around an office lobby" title="Arrive at the board meeting prepared." text="Meeting notes, open questions and promised follow-ups live on the opportunity record, so nothing depends on memory." />
+      <ImageBand src="/propertymanagementgrowth360/images/commercial-property-manager-lobby-tour.webp" alt="Commercial property manager showing two clients around an office lobby" title="Arrive at the board meeting prepared." text="Meeting notes, open questions and promised follow-ups live on the opportunity record, so nothing depends on memory." />
       <Section tone="white" eyebrow="Sales process" title="A pipeline that matches how mandates are awarded">
         <Steps items={[
           { t: "Prospect", d: "Identify target assets and relationships worth nurturing." },

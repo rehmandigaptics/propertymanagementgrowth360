@@ -25,7 +25,7 @@ export function FinalCta({
 
   return (
     <section ref={ref} id="contact" aria-labelledby="cta-title" className="relative isolate overflow-hidden bg-navy-950 py-24 text-white lg:py-32">
-      <Image src="/images/city-district-aerial-dusk.webp" alt="" fill sizes="100vw" className="-z-20 object-cover opacity-25 mix-blend-luminosity" aria-hidden />
+      <Image src="/propertymanagementgrowth360/images/city-district-aerial-dusk.webp" alt="" fill sizes="100vw" className="-z-20 object-cover opacity-25 mix-blend-luminosity" aria-hidden />
       <div className="absolute inset-0 -z-10 bg-gradient-to-b from-navy-950 via-navy-950/80 to-navy-950" aria-hidden />
       <div className="bg-grid-dark mask-radial absolute inset-0 -z-10" aria-hidden />
       <div data-orb className="absolute left-[8%] top-[12%] -z-10 size-72 rounded-full bg-emerald-500/20 blur-[100px]" aria-hidden />

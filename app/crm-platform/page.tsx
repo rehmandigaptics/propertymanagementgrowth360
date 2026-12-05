@@ -8,7 +8,7 @@ import { FinalCta } from "@/components/sections/FinalCta";
 import { pageMeta } from "@/lib/seo";
 import { service } from "@/lib/site";
 
-export const metadata = pageMeta("CRM Platform, Features & Integrations", "A property management CRM for owner leads, pipelines, SMS and email follow-ups, scheduling, unified inbox, attribution and reporting.", "/crm-platform", "/images/crm-dashboard-device-mockup.webp");
+export const metadata = pageMeta("CRM Platform, Features & Integrations", "A property management CRM for owner leads, pipelines, SMS and email follow-ups, scheduling, unified inbox, attribution and reporting.", "/crm-platform", "/propertymanagementgrowth360/images/crm-dashboard-device-mockup.webp");
 
 const frame = (path: string, view: React.ReactNode) => <WindowFrame title={`crm / ${path} · sample data`}>{view}</WindowFrame>;
 

@@ -6,12 +6,12 @@ import { FinalCta } from "@/components/sections/FinalCta";
 import { pageMeta } from "@/lib/seo";
 import { service } from "@/lib/site";
 
-export const metadata = pageMeta("AI Receptionist & Voice Agents", "AI receptionist and voice agents that answer property management inquiries, capture lead details and help book appointments.", "/services/ai-voice-agents", "/images/after-hours-reception-phone.webp");
+export const metadata = pageMeta("AI Receptionist & Voice Agents", "AI receptionist and voice agents that answer property management inquiries, capture lead details and help book appointments.", "/services/ai-voice-agents", "/propertymanagementgrowth360/images/after-hours-reception-phone.webp");
 
 export default function Page() {
   return (
     <>
-      <PageHero variant="photo" image={{ src: "/images/after-hours-reception-phone.webp", alt: "Office reception phone lit at night with city lights beyond", position: "object-[70%_center]" }} crumbs={[{ label: "Services", href: "/services" }, { label: "AI Receptionist & Voice Agents" }]} eyebrow="AI receptionist" title="Every call answered, even after the office closes." lead="A voice agent that greets callers, answers common questions, records what matters and offers appointment times — then hands off to your people." secondary={{ label: "See missed call text back", href: "/crm-platform#explore" }} />
+      <PageHero variant="photo" image={{ src: "/propertymanagementgrowth360/images/after-hours-reception-phone.webp", alt: "Office reception phone lit at night with city lights beyond", position: "object-[70%_center]" }} crumbs={[{ label: "Services", href: "/services" }, { label: "AI Receptionist & Voice Agents" }]} eyebrow="AI receptionist" title="Every call answered, even after the office closes." lead="A voice agent that greets callers, answers common questions, records what matters and offers appointment times — then hands off to your people." secondary={{ label: "See missed call text back", href: "/crm-platform#explore" }} />
       <Showcase eyebrow="Hear the flow" title="A conversation that ends with a booked call" intro="Play the example to see what a caller experiences and what lands in your CRM." bullets={["Greets with your company name and approved wording", "Distinguishes owners, residents and vendors", "Collects units, location and reason for calling", "Offers real calendar slots when connected to your calendar"]}>
         <CallSimulator />
       </Showcase>

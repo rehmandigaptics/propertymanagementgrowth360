@@ -5,7 +5,7 @@ import { FaqExplorer } from "@/components/widgets/main";
 import { FinalCta } from "@/components/sections/FinalCta";
 import { pageMeta } from "@/lib/seo";
 
-export const metadata = pageMeta("Frequently Asked Questions", "Answers about the property management CRM, integrations, GoHighLevel, n8n automation, lead generation and getting started.", "/faqs", "/images/owner-phone-reviewing-paperwork.webp");
+export const metadata = pageMeta("Frequently Asked Questions", "Answers about the property management CRM, integrations, GoHighLevel, n8n automation, lead generation and getting started.", "/faqs", "/propertymanagementgrowth360/images/owner-phone-reviewing-paperwork.webp");
 
 const GROUPS = [
   { name: "General", items: [
@@ -39,7 +39,7 @@ export default function Page() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
-      <PageHero crumbs={[{ label: "FAQs" }]} eyebrow="Help centre" title="Questions, answered plainly." lead="Search or filter by topic. If something is missing, ask us." secondary={{ label: "Explore the CRM", href: "/crm-platform" }} visual={<div className="relative aspect-[16/8] overflow-hidden rounded-lg"><Image src="/images/owner-phone-reviewing-paperwork.webp" alt="Property owner on a phone call while reviewing rental paperwork" fill priority sizes="(min-width:1024px) 50vw, 100vw" className="object-cover" /></div>} />
+      <PageHero crumbs={[{ label: "FAQs" }]} eyebrow="Help centre" title="Questions, answered plainly." lead="Search or filter by topic. If something is missing, ask us." secondary={{ label: "Explore the CRM", href: "/crm-platform" }} visual={<div className="relative aspect-[16/8] overflow-hidden rounded-lg"><Image src="/propertymanagementgrowth360/images/owner-phone-reviewing-paperwork.webp" alt="Property owner on a phone call while reviewing rental paperwork" fill priority sizes="(min-width:1024px) 50vw, 100vw" className="object-cover" /></div>} />
       <Section><FaqExplorer groups={GROUPS} /></Section>
       <FinalCta title="Still have a question?" text="Send it to us and we’ll answer it against your situation." />
     </>

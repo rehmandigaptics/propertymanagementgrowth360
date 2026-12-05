@@ -5,12 +5,12 @@ import { FinalCta } from "@/components/sections/FinalCta";
 import { pageMeta } from "@/lib/seo";
 import { service } from "@/lib/site";
 
-export const metadata = pageMeta("Digital Marketing for Property Managers", "Google Ads, Meta Ads and targeted marketing campaigns that reach rental property owners, tracked through your CRM.", "/services/digital-marketing", "/images/social-ad-smartphone.webp");
+export const metadata = pageMeta("Digital Marketing for Property Managers", "Google Ads, Meta Ads and targeted marketing campaigns that reach rental property owners, tracked through your CRM.", "/services/digital-marketing", "/propertymanagementgrowth360/images/social-ad-smartphone.webp");
 
 export default function Page() {
   return (
     <>
-      <PageHero image={{ src: "/images/social-ad-smartphone.webp", alt: "Hands holding a phone showing a property advertisement" }} crumbs={[{ label: "Services", href: "/services" }, { label: "Digital Marketing" }]} eyebrow="Paid & targeted marketing" title="Marketing measured in owner conversations." lead="Campaigns across Google, Meta and retargeting, connected to your pipeline so you can see which spend leads to real opportunities." secondary={{ label: "How we report", href: "/services/reporting-analytics" }} />
+      <PageHero image={{ src: "/propertymanagementgrowth360/images/social-ad-smartphone.webp", alt: "Hands holding a phone showing a property advertisement" }} crumbs={[{ label: "Services", href: "/services" }, { label: "Digital Marketing" }]} eyebrow="Paid & targeted marketing" title="Marketing measured in owner conversations." lead="Campaigns across Google, Meta and retargeting, connected to your pipeline so you can see which spend leads to real opportunities." secondary={{ label: "How we report", href: "/services/reporting-analytics" }} />
       <Showcase flip eyebrow="Campaigns" title="Different intent needs a different message" intro="Switch between campaign types to see how objective, targeting and copy change." bullets={["Owner-only messaging and negative keywords", "Dedicated landing page for each campaign", "Call and form tracking back to source", "Budget agreed and visible to you"]}>
         <CampaignBoard />
       </Showcase>

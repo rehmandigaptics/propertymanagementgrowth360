@@ -10,7 +10,7 @@ import { FinalCta } from "@/components/sections/FinalCta";
 import { pageMeta } from "@/lib/seo";
 import { SERVICES } from "@/lib/site";
 
-export const metadata = pageMeta("Services for Property Management Companies", "CRM, lead generation, n8n automation, GoHighLevel, AI voice agents, websites, marketing, SEO, reputation, messaging and reporting.", "/services", "/images/colleagues-reviewing-performance-report.webp");
+export const metadata = pageMeta("Services for Property Management Companies", "CRM, lead generation, n8n automation, GoHighLevel, AI voice agents, websites, marketing, SEO, reputation, messaging and reporting.", "/services", "/propertymanagementgrowth360/images/colleagues-reviewing-performance-report.webp");
 
 export default function Page() {
   return (
@@ -25,7 +25,7 @@ export default function Page() {
             return (
               <li key={href} data-stagger className={wide ? "lg:col-span-2" : ""}>
                 <Link href={href} className="group relative isolate flex h-80 flex-col justify-end overflow-hidden rounded-3xl bg-navy-900 p-6 text-white ring-1 ring-navy-900/10 transition-[translate,box-shadow] duration-300 hover:-translate-y-1.5 hover:shadow-[0_32px_56px_-28px_rgba(11,22,40,0.65)] xl:h-[22rem] xl:p-7">
-                  <Image src={`/images/${img}.webp`} alt="" fill sizes={wide ? "(min-width:1024px) 66vw, (min-width:640px) 50vw, 100vw" : "(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw"} className={`-z-20 object-cover transition-transform duration-700 group-hover:scale-105 ${i === 0 ? "object-[50%_15%]" : ""}`} />
+                  <Image src={`/propertymanagementgrowth360/images/${img}.webp`} alt="" fill sizes={wide ? "(min-width:1024px) 66vw, (min-width:640px) 50vw, 100vw" : "(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw"} className={`-z-20 object-cover transition-transform duration-700 group-hover:scale-105 ${i === 0 ? "object-[50%_15%]" : ""}`} />
                   <span className="absolute inset-0 -z-10 bg-gradient-to-t from-navy-950 via-navy-950/65 via-45% to-navy-950/5" aria-hidden />
                   <span className="absolute inset-x-0 bottom-0 h-1 origin-left scale-x-0 bg-gradient-to-r from-emerald-500 via-emerald-400 to-teal-300 transition-[scale] duration-500 group-hover:scale-x-100 group-focus-visible:scale-x-100" aria-hidden />
 

@@ -296,7 +296,7 @@ export function Related({ title, items, tone = "paper" }: { title: string; items
         {items.map(({ href, title: name, short, img, Icon }) => (
           <li key={href} data-stagger>
             <Link href={href} className="group relative isolate flex h-80 flex-col justify-end overflow-hidden rounded-3xl bg-navy-900 p-6 text-white ring-1 ring-navy-900/10 transition-[translate,box-shadow] duration-300 hover:-translate-y-1.5 hover:shadow-[0_32px_56px_-28px_rgba(11,22,40,0.65)]">
-              <Image src={`/images/${img}.webp`} alt="" fill sizes="(min-width:640px) 33vw, 100vw" className="-z-20 object-cover transition-transform duration-700 group-hover:scale-105" />
+              <Image src={`/propertymanagementgrowth360/images/${img}.webp`} alt="" fill sizes="(min-width:640px) 33vw, 100vw" className="-z-20 object-cover transition-transform duration-700 group-hover:scale-105" />
               <span className="absolute inset-0 -z-10 bg-gradient-to-t from-navy-950 via-navy-950/65 via-45% to-navy-950/5" aria-hidden />
               <span className="absolute inset-x-0 bottom-0 h-1 origin-left scale-x-0 bg-gradient-to-r from-emerald-500 via-emerald-400 to-teal-300 transition-[scale] duration-500 group-hover:scale-x-100 group-focus-visible:scale-x-100" aria-hidden />
               <span className="absolute left-5 top-5 grid size-12 place-items-center rounded-2xl bg-white text-navy-900 shadow-lg transition-colors duration-300 group-hover:bg-emerald-500">

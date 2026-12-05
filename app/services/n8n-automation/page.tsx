@@ -6,7 +6,7 @@ import { FinalCta } from "@/components/sections/FinalCta";
 import { pageMeta } from "@/lib/seo";
 import { service } from "@/lib/site";
 
-export const metadata = pageMeta("n8n Automation Services", "Custom n8n workflows for property management companies: connect your CRM, forms, calendars and software and remove repetitive tasks.", "/services/n8n-automation", "/images/automation-workflow-laptop.webp");
+export const metadata = pageMeta("n8n Automation Services", "Custom n8n workflows for property management companies: connect your CRM, forms, calendars and software and remove repetitive tasks.", "/services/n8n-automation", "/propertymanagementgrowth360/images/automation-workflow-laptop.webp");
 
 export default function Page() {
   return (

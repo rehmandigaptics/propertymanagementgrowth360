@@ -67,7 +67,7 @@ function Heading({ children }: { children: string }) {
 function Promo({ title, text, href, cta, img }: { title: string; text: string; href: string; cta: string; img: string }) {
   return (
     <Link href={href} className="group/promo relative isolate flex min-h-64 flex-col justify-end overflow-hidden rounded-xl bg-navy-900 p-5">
-      <Image src={`/images/${img}.webp`} alt="" fill sizes="320px" className="-z-20 object-cover transition-transform duration-700 group-hover/promo:scale-105" />
+      <Image src={`/propertymanagementgrowth360/images/${img}.webp`} alt="" fill sizes="320px" className="-z-20 object-cover transition-transform duration-700 group-hover/promo:scale-105" />
       <span className="absolute inset-0 -z-10 bg-gradient-to-t from-navy-950 via-navy-950/80 to-navy-950/10" aria-hidden />
       <span className="font-display text-lg font-bold text-white">{title}</span>
       <span className="mt-1.5 text-sm leading-relaxed text-slate-300">{text}</span>
@@ -108,7 +108,7 @@ function MegaPanel({ k }: { k: MegaKey }) {
               <li key={href}>
                 <Link href={href} className={itemCls}>
                   <span className="relative h-16 w-20 shrink-0 overflow-hidden rounded-lg">
-                    <Image src={`/images/${img}.webp`} alt="" fill sizes="80px" className="object-cover transition-transform duration-500 group-hover/item:scale-110" />
+                    <Image src={`/propertymanagementgrowth360/images/${img}.webp`} alt="" fill sizes="80px" className="object-cover transition-transform duration-500 group-hover/item:scale-110" />
                   </span>
                   <ItemBody title={title} short={short} />
                 </Link>

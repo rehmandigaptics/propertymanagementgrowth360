@@ -31,7 +31,7 @@ export function WhyUs() {
 
           <div className="mt-12 grid grid-cols-1 gap-5 lg:grid-cols-[5fr_8fr]">
             <div data-reveal="mask" className="relative aspect-[4/3] overflow-hidden rounded-2xl lg:aspect-auto lg:h-full">
-              <Image src="/images/property-management-team-planning.webp" alt="Property management team reviewing plans together around a laptop" fill sizes="(min-width: 1024px) 38vw, 100vw" className="object-cover" />
+              <Image src="/propertymanagementgrowth360/images/property-management-team-planning.webp" alt="Property management team reviewing plans together around a laptop" fill sizes="(min-width: 1024px) 38vw, 100vw" className="object-cover" />
               <div className="absolute inset-0 bg-gradient-to-t from-navy-950/70 via-transparent to-transparent" aria-hidden />
               <div className="glass-dark absolute inset-x-4 bottom-4 hidden rounded-xl p-4 sm:block">
                 <p className="font-mono text-[10px] uppercase tracking-wider text-emerald-300">Implementation checklist</p>

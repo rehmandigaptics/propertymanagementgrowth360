@@ -6,12 +6,12 @@ import { FinalCta } from "@/components/sections/FinalCta";
 import { pageMeta } from "@/lib/seo";
 import { service } from "@/lib/site";
 
-export const metadata = pageMeta("Reporting & Growth Analytics", "Track lead sources, campaign performance, sales pipelines and conversion opportunities for your property management company.", "/services/reporting-analytics", "/images/business-analytics-monitor.webp");
+export const metadata = pageMeta("Reporting & Growth Analytics", "Track lead sources, campaign performance, sales pipelines and conversion opportunities for your property management company.", "/services/reporting-analytics", "/propertymanagementgrowth360/images/business-analytics-monitor.webp");
 
 export default function Page() {
   return (
     <>
-      <PageHero variant="editorial" crumbs={[{ label: "Services", href: "/services" }, { label: "Reporting & Analytics" }]} eyebrow="Reporting & analytics" title="One honest view of growth." lead="See where owner leads come from, how they move and where they stall — without stitching spreadsheets together." visual={<div className="relative aspect-[21/8] overflow-hidden rounded-lg"><Image src="/images/business-analytics-monitor.webp" alt="Wide monitor displaying business analytics charts in a modern office" fill priority sizes="100vw" className="object-cover" /></div>} secondary={{ label: "CRM reporting", href: "/crm-platform#features" }} />
+      <PageHero variant="editorial" crumbs={[{ label: "Services", href: "/services" }, { label: "Reporting & Analytics" }]} eyebrow="Reporting & analytics" title="One honest view of growth." lead="See where owner leads come from, how they move and where they stall — without stitching spreadsheets together." visual={<div className="relative aspect-[21/8] overflow-hidden rounded-lg"><Image src="/propertymanagementgrowth360/images/business-analytics-monitor.webp" alt="Wide monitor displaying business analytics charts in a modern office" fill priority sizes="100vw" className="object-cover" /></div>} secondary={{ label: "CRM reporting", href: "/crm-platform#features" }} />
       <Showcase eyebrow="Dashboard" title="Switch the range, keep the context" intro="Every figure ties back to contacts in your pipeline, so you can drill from a number to the people behind it." bullets={["Leads, bookings and pipeline value side by side", "Source comparison across channels", "Stage-by-stage conversion", "Scheduled summaries for leadership"]}>
         <ReportDashboard />
       </Showcase>
