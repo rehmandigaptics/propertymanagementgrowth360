@@ -20,7 +20,7 @@ const siteDescription =
   "An all-in-one CRM, lead generation, and automation solution built to help property management companies attract more property owners, streamline operations, and scale.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://propertymanagementgrowth360.com"),
+  metadataBase: new URL("https://rehmandigaptics.github.io/propertymanagementgrowth360"),
   title: {
     default: "PropertyManagementGrowth360 — CRM, Lead Generation & Automation for Property Managers",
     template: "%s | PropertyManagementGrowth360",

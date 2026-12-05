@@ -20,7 +20,7 @@ import {
 } from "lucide-react";
 
 export const SITE_NAME = "PropertyManagementGrowth360";
-export const SITE_URL = "https://propertymanagementgrowth360.com";
+export const SITE_URL = "https://rehmandigaptics.github.io/propertymanagementgrowth360";
 
 export type NavItem = { slug: string; href: string; title: string; short: string; img: string; Icon: LucideIcon };
 
